@@ -1,103 +1,23 @@
-# Student Mentorship App - Complete Full-Stack Application
+# Mentor Connect
 
-A comprehensive DBMS project featuring a fully functional Student Mentorship Application built with React (Frontend), Node.js/Express (Backend), and MySQL (Database).
+A full-stack mentorship platform designed to connect students and mentors through an intuitive and responsive web application.
 
-## Project Structure
+> **Team Project**
 
-```
-final dbms/
-├── frontend/              # React Application
-│   ├── public/
-│   │   └── index.html
-│   ├── src/
-│   │   ├── pages/        # Page components
-│   │   ├── services/     # API services
-│   │   ├── styles/       # CSS files
-│   │   ├── App.js
-│   │   └── index.js
-│   └── package.json
-├── backend/              # Node.js/Express Server
-│   ├── config/           # Database configuration
-│   ├── middleware/       # Authentication middleware
-│   ├── routes/           # API routes
-│   ├── server.js         # Main server file
-│   ├── .env              # Environment variables
-│   └── package.json
-└── database/
-    └── schema.sql        # MySQL database schema
-```
+This project was collaboratively developed by:
 
-## Core Features
+- **Abhay Yashawanth**
+- **Arjun C V**
 
-### 1. Mentor-Mentee Assignment Management
-- Admin assigns mentors to students
-- Track assignment dates and status (active/inactive/completed)
-- Each mentor can view assigned mentees
-- View mentee workload per mentor
+The project is showcased in this repository as part of my personal portfolio. All team members contributed to the design, development, testing, and implementation of the application.
 
-### 2. Student Profile Management
-- Store complete student details (name, roll number, email, phone, program, year, academic status)
-- View mentee list per mentor
-- Search and filter students
+---
 
-### 3. Mentor Profile Management
-- Store mentor details (name, email, department, availability)
-- Track mentor workload (number of mentees)
-- Update mentor profile
+## Contributors
 
-### 4. Meeting Scheduling
-- Schedule meetings with mentees
-- Meeting details: date, time, duration, mode (online/offline), location
-- Track meeting status: scheduled, done, missed, cancelled
-- View upcoming and overdue meetings
+- **Abhay Yashawanth** – Development, implementation, testing, and project collaboration.
+- **Arjun C V** – Development, implementation, testing, and project collaboration.
 
-### 5. Goal Tracking
-- Set goals for students
-- Goal status: open, in-progress, completed, deferred
-- Target date tracking
-- Priority levels (low, medium, high)
+---
 
-### 6. Notes and Feedback
-- Add notes after each meeting
-- General notes for students (behaviour, performance, attendance)
-- Edit and manage student feedback
-
-### 7. Interventions / Support Actions
-- Record special actions for struggling students
-- Types: counseling, tutoring, parental meeting, other
-- Track outcome
-- Status: pending, completed, ongoing
-
-### 8. Reports & Analytics
-- Upcoming meetings list
-- Overdue meetings report
-- Students at-risk (attendance issues, missed meetings, deferred goals)
-- Number of mentees per mentor
-- Dashboard statistics
-
-## Technology Stack
-
-### Frontend
-- React 18
-- React Router (for navigation)
-- Axios (for API calls)
-- CSS3 (styled components)
-
-### Backend
-- Node.js
-- Express.js
-- MySQL2 (database driver)
-- JWT (authentication)
-- bcryptjs (password hashing)
-
-### Database
-- MySQL
-- 9 interconnected tables with proper relationships
-
-## Installation & Setup
-
-### Prerequisites
-- Node.js (v14 or higher)
-- MySQL Server
-- npm or yarn
-
+*This repository is maintained under **Abhay Yashawanth's** GitHub profile for portfolio purposes while acknowledging the collaborative nature of the project.*
